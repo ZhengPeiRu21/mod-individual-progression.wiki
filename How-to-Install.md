@@ -10,7 +10,7 @@ b. Clicking Code->Download Zip in GitHub UI
 3. Re-run Cmake to detect the newly installed module
 4. Start your AzerothCore build
 5. While waiting for the building, run the SQL files. Please pay special attention to the following:
-> All files that begin with "optional_" or "zz_optional" have some changes that some players may want to change (for example, correct Vanilla item stack sizes, which tend to be smaller than WotLK,) They are configured to the most commonly desired defaults, but please examine these files to decide if you would like to not use any of them. If you would like to not use a change, simply delete or do not run the SQL file.
+> All files that begin with "optional_" or "zz_optional" have some changes that some players may want to not run (for example, correct Vanilla item stack sizes, which tend to be smaller than WotLK,) They are configured to the most commonly desired defaults, but please examine these files to decide if you would like to not use any of them. If you would like to not use a change, simply delete or do not run that particular SQL file.
 
 > Note that one file, optional_remove_quest_markers, is commented out by default because the majority of players like the quest markers added in late WotLK. If you would like to remove quest markers, please uncomment the four lines in this file.
 
