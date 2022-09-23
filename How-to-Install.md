@@ -15,7 +15,9 @@ b. Clicking Code->Download Zip in GitHub UI
 > Note that one file, optional_remove_quest_markers, is commented out by default because the majority of players like the quest markers added in late WotLK. If you would like to remove quest markers, please uncomment the four lines in this file.
 
 The SQL files can be run one of two ways:
+
 a. If using the AzerothCore auto-db updater: Copy all files into AzerothCore/data/custom/db_world
+
 b. Manually installed through your SQL interface of choice (SQL CLI, HeidiSQL, etc.)
 
 6. Copy mod-individual-progression/conf/individualProgression.conf.dist to the config/modules directory relative to your AzerothCore binary. If the modules folder does not exist, please create it.
