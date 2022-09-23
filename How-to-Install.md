@@ -30,3 +30,5 @@ b. Manually installed through your SQL interface of choice (SQL CLI, HeidiSQL, e
 > c. Place the patch-V.mpq file into the Data directory of the client.
 
 > d. Patch-J is an optional client patch that will restore the original login screen. Patch-U is an optional client patch that will restore original loading screens. Both of these are visual only changes that are completely optional and client-only, and only affect the client where they are installed. Players can choose whether or not to install them.
+
+> e. Additionally, for an even more accurate pre-WotLK experience, users may wish to install [this addon](https://github.com/ZhengPeiRu21/hide-vendor-price), which hides vendor prices for items unless at a vendor. This feature was removed in late WotLK, allowing the client to always show item prices. This is a regular WoW addon installed by placing into the Interface/Addons directory. Like the loading screen patches, this is visual only and can be installed per player according to player preference.
