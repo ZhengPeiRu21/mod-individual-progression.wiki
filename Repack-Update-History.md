@@ -1,0 +1,26 @@
+Update 2022-10-24
+This updates to the latest version of AzerothCore and all modules. Please note that the some DBC files have been changed and need to be updated if updating an existing installation using Update.7z. To update your DBC files:
+
+    Download IndividualProgression [dbc.zip](https://github.com/ZhengPeiRu21/mod-individual-progression/raw/master/optional/dbc.zip)
+    Place the .dbc files from dbc.zip into the data/dbc directory, overwriting existing files
+    Place the .mpq files from dbc.zip into the Data directory of your WoW client
+
+These steps are not necessary if you are performing a new installation.
+
+Update 2022-10-17
+This updates to the latest version of AzerothCore and all modules. The bug blocking the Challenge Modes module from working is resolved, so this feature can now be safely enabled. Please let me know if you see any issues!
+
+Update 2022-10-08
+Fixes an issue where the Death Knight starting progression level was incorrectly being applied to all classes, not just Death Knights. Please update!
+
+Update 2022-10-07
+This updates to the latest version of AzerothCore and all modules, including many spell bonus coefficients that were fixed in the latest AzerothCore. This fixes spells like Paladin's Judgement.
+
+In addition, this release now includes the new [Challenge Modes](https://github.com/ZhengPeiRu21/mod-challenge-modes) module. This is disabled by default - enable it through the new config file in the configs/modules directory.
+
+Update 2022-10-02
+This updates to the latest version of AzerothCore and all modules, including fixing a bug where Blood Elf Warlocks were missing the quest to get their imps.
+I have also added an optional download, ReenableQuestMarkers.7z. Quest markers are disabled by default in the repack because they were not part of the game until 3.2, so quests were not designed with them and this is the more authentic experience, but many players still miss them; extract this 7z file to your repack directory and run add_quest_markers.bat to re-enable the quest markers. The included .sql files and the .bat file can be deleted once the update is complete. In the future, I will add this as a config option.
+
+Update 2022-09-28
+In addition to updating to the latest version of AzerothCore and all modules, this update addresses a crash when speaking with the Reagent Banker or Transmog NPCs.
