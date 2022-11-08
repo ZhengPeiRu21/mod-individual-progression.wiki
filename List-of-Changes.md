@@ -43,6 +43,10 @@ This module introduces the following changes. All changes can be made optional b
 * Change "badge-style" rewards (badges, emblems, etc.) to drop appropriate rewards for the correct original progression tier of the content when it was released, rather than catch-up badges for the latest tier
 * Restore original mechanic immunities (such as bleed immunity for elementals,) spell school resistances, and spell school immunities to all creatures
 * Restore original Vanilla and TBC regen values for health and mana (greatly boosted in 3.3 to remove the need for food and drink while leveling)
+* Restore removed creatures to the Vanilla world, such as Mana Sprite and Ley Sprite at Deadwind Pass
+* Adjust the levels of all non-combat NPCs added in later expansions to previous expansion areas to fit with the correct level ranges for those areas (for example, Locksmiths are no longer among the highest leveled NPCs in capitals just because they were added in a later expansion)
+* Restore all "time-limited" items that were removed to create scarcity among players in later patches, such as Ruby Shades from Haris Pilton
+* Restore Undercity to its pre-Wrathgate state (abomination guards, Varimathras, etc.)
 
 # Profession Changes
 * (_Optional Files_) Restore the need to be near a Lexicon of Power to change Glyphs (Changed in patch 3.1)
@@ -55,10 +59,8 @@ This module introduces the following changes. All changes can be made optional b
 * Restore progression between profession trainers (Apprentice, Journeyman, Expert, Artisan, Master, Grand Master) for all professions
 * Restore unique locations for Artisan trainers
 * Restore removed unique skinning items such as Shadowcat Hide
-* Restore removed creatures to the Vanilla world, such as Mana Sprite and Ley Sprite at Deadwind Pass
-* Adjust the levels of all non-combat NPCs added in later expansions to previous expansion areas to fit with the correct level ranges for those areas (for example, Locksmiths are no longer among the highest leveled NPCs in capitals just because they were added in a later expansion)
-* Restore all "time-limited" items that were removed to create scarcity among players in later patches, such as Ruby Shades from Haris Pilton
-* Restore Undercity to its pre-Wrathgate state (abomination guards, Varimathras, etc.)
+* Mature Black Dragon Sinew once again only drops from Onyxia (was moved when Onyxia was removed)
+
 
 # Class Specific Changes
 * Hunter - Restore original ammo stack sizes (200 instead of 1000) to restore usefulness of ammo pouch/quiver progression. (Changed in patch 3.1)
