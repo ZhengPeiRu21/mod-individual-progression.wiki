@@ -51,6 +51,7 @@ This module introduces the following changes. All changes can be made optional b
 # Profession Changes
 * (_Optional Files_) Restore the need to be near a Lexicon of Power to change Glyphs (Changed in patch 3.1)
 * (_Optional Files_) Restore original Vanilla and TBC crafting recipes, including pre-nerf versions for recipes nerfed in later patches of the same expansion
+* (_Optional Files_) Restore special crafting requirements, such as needing to be at an Alchemy Lab for high level Alchemy recipes
 * Limit all crafting recipes to only be available when players reach the appropriate progression tiers
 * (_Configurable_) Restore Fishing leveling to its pre-3.1 behavior (requires fishing to be leveling in level-appropriate zones)
 * Restore all recipes to their original locations - world drops, boss and raid drops, unique vendor purchases, etc.
