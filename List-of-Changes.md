@@ -47,6 +47,7 @@ This module introduces the following changes. All changes can be made optional b
 * Adjust the levels of all non-combat NPCs added in later expansions to previous expansion areas to fit with the correct level ranges for those areas (for example, Locksmiths are no longer among the highest leveled NPCs in capitals just because they were added in a later expansion)
 * Restore all "time-limited" items that were removed to create scarcity among players in later patches, such as Ruby Shades from Haris Pilton
 * Restore Undercity to its pre-Wrathgate state (abomination guards, Varimathras, etc.)
+* Restore reputation requirements to items that originally required them, such as Argent Dawn enchants
 
 # Profession Changes
 * (_Optional Files_) Restore the need to be near a Lexicon of Power to change Glyphs (Changed in patch 3.1)
