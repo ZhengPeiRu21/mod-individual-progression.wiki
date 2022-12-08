@@ -1,3 +1,6 @@
+**Update 2022-11-23**
+This updates to the latest version of AzerothCore and all modules, notably fixing an issue where 40-man Onyxia would summon whelps at the wrong level and was not skinnable to create the Onyxia Scale Cloak (thanks blazersrng for pointing out this issue!)
+
 **Update 2022-10-24**
 This updates to the latest version of AzerothCore and all modules. Please note that the some DBC files have been changed and need to be updated if updating an existing installation using Update.7z. To update your DBC files:
 1. Download IndividualProgression [dbc.zip](https://github.com/ZhengPeiRu21/mod-individual-progression/raw/master/optional/dbc.zip)
