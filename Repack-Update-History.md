@@ -1,3 +1,12 @@
+**Update 2023-01-31**
+Happy Rabbit Year! This updates to the latest version of AzerothCore and all modules.
+
+This version of the server uses a new version of map data. If you are updating from an older version, please ensure you have downloaded the latest map data as explained in the installation instructions.
+
+This update introduces some additional config options. If you are updating from an older version, you may see some warning on server startup. These can be safely ignored, but if you would like to resolve them, please use the new config files from the release archive, or just put the correct new lines into your config files as explained in the warning message.
+
+Please report any issues in the issue tracker to be fixed!
+
 **Update 2022-11-23**
 This updates to the latest version of AzerothCore and all modules, notably fixing an issue where 40-man Onyxia would summon whelps at the wrong level and was not skinnable to create the Onyxia Scale Cloak (thanks blazersrng for pointing out this issue!)
 
