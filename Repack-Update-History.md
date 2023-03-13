@@ -1,3 +1,8 @@
+**Update 2023-03-01**
+This updates to the latest version of AzerothCore and all modules. Many issues are fixed, especially in TBC content. Please see changelogs for AzerothCore master and individual modules for specific details on what was fixed.
+
+Like the previous release, this update introduces some additional config options. If you are updating from an older version, you may see some warning on server startup. These can be safely ignored, but if you would like to resolve them, please use the new config files from the release archive, or just put the correct new lines into your config files as explained in the warning message.
+
 **Update 2023-01-31**
 Happy Rabbit Year! This updates to the latest version of AzerothCore and all modules.
 
