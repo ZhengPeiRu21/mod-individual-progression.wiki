@@ -1,3 +1,6 @@
+**Update 2023-03-13**
+This updates to the latest version of AzerothCore and all modules. Many thanks to @AlvinZhu for his many reported issues and submitted fixes!
+
 **Update 2023-03-01**
 This updates to the latest version of AzerothCore and all modules. Many issues are fixed, especially in TBC content. Please see changelogs for AzerothCore master and individual modules for specific details on what was fixed.
 
