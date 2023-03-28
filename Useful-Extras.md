@@ -3,5 +3,5 @@ Here are some useful additional scripts or add-ons that complement Individual Pr
 ## Set Progression Level NPC (by [Day36512](https://github.com/Day36512))
 https://github.com/Day36512/Acore_Lua_Set_Individual_Progression_NPC
 
-## Group Loot All Quest Items (by [Kuiriel](https://github.com/Kuiriel))
+## Group Loot All Quest Items (by Pangolp)
 https://github.com/ZhengPeiRu21/mod-individual-progression/issues/105#issue-1628774138
