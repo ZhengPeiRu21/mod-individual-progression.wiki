@@ -1,3 +1,6 @@
+**Update 2023-04-05**
+This updates to the latest version of AzerothCore and all modules. In particular are improvements to TBC content and Naxx 40.
+
 **Update 2023-03-13**
 This updates to the latest version of AzerothCore and all modules. Many thanks to @AlvinZhu for his many reported issues and submitted fixes!
 
