@@ -1,3 +1,6 @@
+**Update 2023-04-20**
+This updates to the latest version of AzerothCore and all modules. In particular, this fixes a significant regression that caused Vanilla scaling adjustments to apply at full value to all characters less than level 60, rather than gradually from levels 11-60 as intended.
+
 **Update 2023-04-05**
 This updates to the latest version of AzerothCore and all modules. In particular are improvements to TBC content and Naxx 40.
 
