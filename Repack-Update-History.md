@@ -1,3 +1,19 @@
+**Update 2023-05-01**
+This updates to the latest version of AzerothCore and all modules. This fixes a recent regression with Vanilla power scaling - thanks Day36512 for reporting this issue!
+
+This release requires a specific step for those updating from a previous release - please add the following line to your worldserver.conf:
+`DBC.EnforceItemAttributes = 0`
+
+Please note that the module has not yet been updated to account for some recent changes to the way AzerothCore reads item data, so you may see several warnings as the server boots. The following config option will allow these to be safely ignored, and all item changes will still correctly apply. This config change is already in place for those downloading the fresh release rather than updating. A future update will provide a cleaner solution.
+
+Please note that if updating from a character database that has not been updated since March 13, you may encounter some issues with this update due to recent changes to the SQL tables. Running the updates from the previous release prior to those for this release should resolve all issues. Please feel free to contact me for support if you need help.
+
+I will be on vacation for the next six weeks, so there may be no repack updates during that time. However, once I return, I plan to begin implementing the following features due to popular request - all will be disabled by default but can be enabled and configured through config changes:
+
+- AHBot module included in the build
+- A new configurable leech module that will heal players a percentage of damage done when doing solo dungeons/raids - along with autobalance, this will allow players playing certain classes to play through this content solo.
+- NPCBots integration  - Playerbots integration is still planned but it may still be quite some time until it is stable enough to use, so this will provide an alternative.
+
 **Update 2023-04-20**
 This updates to the latest version of AzerothCore and all modules. In particular, this fixes a significant regression that caused Vanilla scaling adjustments to apply at full value to all characters less than level 60, rather than gradually from levels 11-60 as intended.
 
