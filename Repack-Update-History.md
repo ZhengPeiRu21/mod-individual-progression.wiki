@@ -1,3 +1,8 @@
+**Update 2023-06-17**
+This updates to the latest version of AzerothCore and all modules. One notable update is a new version of AutoBalance with additional configuration options. If updating from an old version, please migrate your config changes to the new config file included in the Update archive. The default configuration settings should have the same results as the previous AutoBalance settings.
+
+The AHBot module is now included in the worldserver. It is disabled by default and can be enabled by using values in the newly provided config file for the module.
+
 **Update 2023-05-01**
 This updates to the latest version of AzerothCore and all modules. This fixes a recent regression with Vanilla power scaling - thanks Day36512 for reporting this issue!
 
