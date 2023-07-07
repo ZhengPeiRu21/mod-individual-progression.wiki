@@ -1,3 +1,6 @@
+**Update 2023-06-28**
+This updates to the latest version of AzerothCore and all modules. Notable fixes include a fix to autobalance instances when level scaling is disabled (default setting.)
+
 **Update 2023-06-17**
 This updates to the latest version of AzerothCore and all modules. One notable update is a new version of AutoBalance with additional configuration options. If updating from an old version, please migrate your config changes to the new config file included in the Update archive. The default configuration settings should have the same results as the previous AutoBalance settings.
 
