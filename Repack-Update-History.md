@@ -1,3 +1,6 @@
+**Update 2023-07-07**
+This updates to the latest version of AzerothCore and all modules. Notable fixes include improvements to rogue poisons and hunter pets not receiving XP during certain progression states.
+
 **Update 2023-06-28**
 This updates to the latest version of AzerothCore and all modules. Notable fixes include a fix to autobalance instances when level scaling is disabled (default setting.)
 
