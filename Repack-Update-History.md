@@ -1,3 +1,17 @@
+**Update 2023-07-26**
+This update now integrates the excellent NPCBots by trickerer. They are disabled by default but can be enabled and configured in the worldserver config. Please note that I can provide only minimal support for the bots; for questions or support, please visit their [original repo](https://github.com/trickerer/AzerothCore-wotlk-with-NPCBots).
+
+In addition, the following new modules are now installed:
+- mod-leech
+- mod-aoe-loot
+- mod-instance-reset
+
+These modules are disabled by default but can be enabled through their respective configs.
+
+For those updating from a previous release, please take care that the config dir provided in the Update archive may overwrite custom changes you have made - please use caution and migrate your changes appropriately.
+
+In addition, as always, AzerothCore and all installed modules have been updated to their latest versions.
+
 **Update 2023-07-07**
 This updates to the latest version of AzerothCore and all modules. Notable fixes include improvements to rogue poisons and hunter pets not receiving XP during certain progression states.
 
