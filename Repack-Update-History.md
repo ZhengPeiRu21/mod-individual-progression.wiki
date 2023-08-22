@@ -1,3 +1,8 @@
+**Update 2023-08-10**
+For usage with Individual Progression's recent restoration of PvP Rank requirements for Vanilla PvP gear, this build now includes mod-pvp-titles, disabled by default.
+
+In addition, as always, AzerothCore and all installed modules have been updated to their latest versions.
+
 **Update 2023-07-26**
 This update now integrates the excellent NPCBots by trickerer. They are disabled by default but can be enabled and configured in the worldserver config. Please note that I can provide only minimal support for the bots; for questions or support, please visit their [original repo](https://github.com/trickerer/AzerothCore-wotlk-with-NPCBots).
 
