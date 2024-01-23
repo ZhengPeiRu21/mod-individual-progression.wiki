@@ -1,3 +1,9 @@
+**Update 2023-11-29**
+AzerothCore and all modules have been updated to their latest versions. Thanks again to all contributors helping to improve the module!
+Please note that this release updates to the newest version of AutoBalance rather than using the NPCbot fork. I recommend using the player offset config option to adjust it if you are using bots.
+
+Per request, this update now includes the Random Enchants module as an optional module that can be enabled through config options. It is disabled by default. 
+
 **Update 2023-08-10**
 For usage with Individual Progression's recent restoration of PvP Rank requirements for Vanilla PvP gear, this build now includes mod-pvp-titles, disabled by default.
 
