@@ -1,3 +1,7 @@
+**Update 2024-01-22**
+AzerothCore and all modules have been updated to their latest versions. Thanks again to all contributors helping to improve the module!
+This release changes the random enchants module to the more recent StatBooster module by [AnchyDev](https://github.com/AnchyDev). As usual, it is disabled by default and can be enabled through its config.
+
 **Update 2023-11-29**
 AzerothCore and all modules have been updated to their latest versions. Thanks again to all contributors helping to improve the module!
 Please note that this release updates to the newest version of AutoBalance rather than using the NPCbot fork. I recommend using the player offset config option to adjust it if you are using bots.
