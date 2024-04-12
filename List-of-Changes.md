@@ -48,6 +48,7 @@ This module introduces the following changes. All changes can be made optional b
 * Restore all "time-limited" items that were removed to create scarcity among players in later patches, such as Ruby Shades from Haris Pilton
 * Restore Undercity to its pre-Wrathgate state (abomination guards, Varimathras, etc.)
 * Restore reputation requirements to items that originally required them, such as Argent Dawn enchants
+* (_Optional_) Add items that were only available to players through out-of-game means (TCG promotional items, real money purchases, etc) to appropriate places in game, such as Tabard of Flame being a rare drop from Ragnaros and Celestial Steed as a rare drop from Algalon the Observer.
 
 # Profession Changes
 * (_Optional Files_) Restore the need to be near a Lexicon of Power to change Glyphs (Changed in patch 3.1)
