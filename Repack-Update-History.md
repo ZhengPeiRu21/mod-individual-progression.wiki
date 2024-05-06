@@ -1,3 +1,6 @@
+**Update 2024-04-18**
+This release fixes config and SQL related issues from the previous release, along with resolving a number of config related warnings during startup. Also included are StraysFromPath's StatBooster default values, for those who are using that module. As always, AzerothCore and all modules have been updated to their latest versions. Thanks again to all contributors helping to improve the module!
+
 **Update 2024-01-22**
 AzerothCore and all modules have been updated to their latest versions. Thanks again to all contributors helping to improve the module!
 This release changes the random enchants module to the more recent StatBooster module by [AnchyDev](https://github.com/AnchyDev). As usual, it is disabled by default and can be enabled through its config.
