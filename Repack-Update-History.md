@@ -1,3 +1,6 @@
+**Update 2024-05-06**
+This releases includes a large number of Naxx 40 fixes, with many thanks to jellemeeus! AzerothCore and all modules have been updated to their latest versions. Thanks again to all contributors helping to improve the module!
+
 **Update 2024-04-18**
 This release fixes config and SQL related issues from the previous release, along with resolving a number of config related warnings during startup. Also included are StraysFromPath's StatBooster default values, for those who are using that module. As always, AzerothCore and all modules have been updated to their latest versions. Thanks again to all contributors helping to improve the module!
 
