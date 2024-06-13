@@ -1,3 +1,8 @@
+**Update 2024-05-30**
+AzerothCore and all modules have been updated to their latest versions. Thanks again to all contributors helping to improve the module!
+
+Please note that if updating from an old version, it is necessary to run [this SQL file](https://github.com/trickerer/AzerothCore-wotlk-with-NPCBots/blob/npcbots_3.3.5/data/sql/custom/db_characters/2024_05_29_00_characters_npcbot_logs.sql) on your character database due to an update in NPCBots.
+
 **Update 2024-05-06**
 This releases includes a large number of Naxx 40 fixes, with many thanks to jellemeeus! AzerothCore and all modules have been updated to their latest versions. Thanks again to all contributors helping to improve the module!
 
