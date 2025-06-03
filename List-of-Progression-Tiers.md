@@ -18,7 +18,7 @@ The AQ war effort is active during this tier. It can't be completed, but all the
 
 ## Final quest: Might of Kalimdor or Bang a Gong!
 
-# Tier 5 - AQ-War
+# Tier 5 - AQ-War (Level 60)
 During this phase the AQ war is active. This phase can be completed by completing the new Chaos and Destruction quest.
 The AQ20 and AQ40 raids are available, the gate to AQ is open. However, the quest NPCs for AQ equipment are not available until after the war ends.
 
@@ -36,7 +36,7 @@ The Scourge Invasion is also active during this tier. Although it can't be compl
 
 ## Final boss: Kel'thuzad
 
-# Tier 8 - Pre-TBC
+# Tier 8 - Pre-TBC (Level 60)
 This is a short phase. Enemies are coming out of the Dark Portal. Help the Argent Dawn defend against the incoming invasion.
 
 ## Final quest: Into the Breach
