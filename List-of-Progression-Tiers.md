@@ -19,7 +19,7 @@ The AQ war effort is active during this tier. It can't be completed, but all the
 ## Final quest: Might of Kalimdor or Bang a Gong!
 
 # Tier 5 - AQ-War (Level 60)
-During this phase the AQ war is active. This phase can be completed by completing the new Chaos and Destruction quest.
+During this phase the AQ war is active. This phase ends after completing the new Chaos and Destruction quest.
 The AQ20 and AQ40 raids are available, the gate to AQ is open. However, the quest NPCs for AQ equipment are not available until after the war ends.
 
 ## Final quest: Chaos and Destruction
