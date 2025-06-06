@@ -30,7 +30,7 @@ This phase requires players to complete AQ40 to continue, but they will also now
 ## Final boss: C'thun
 
 # Tier 7 - Naxxramas (Level 60)
-The Light's Hope chapel and its associated quests and NPCs will now be available, allowing for attunement to Naxxramas. Once attuned, players will need to enter at least once through the original beta Naxxramas entrance in the back of Stratholme, after which they can take a shortcut through the Naxxramas teleporter in EPL (please note that the teleporter is a crystal added in the closest Ziggurath to the Cauldron placed at the original Naxx teleporter location - this was the closest implementation that could be done without client map edits.)
+The Light's Hope chapel and its associated quests and NPCs will now be available, allowing for attunement to Naxxramas. Once attuned, players can enter through the Naxxramas teleporter in EPL (please note that the teleporter is a crystal added in the closest Ziggurath to the Cauldron placed at the original Naxx teleporter location - this was the closest implementation that could be done without client map edits.)
 
 The Scourge Invasion is also active during this tier. Although it can't be completed, it will end after Kel'thuzad has been defeated.
 
