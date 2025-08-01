@@ -38,6 +38,7 @@ This module introduces the following changes. All changes can be made optional b
 * Restore original race and class stats for levels 1-70 (normalized in patch 3.0)
 * (_Optional_) Re-route _The Bravery_ to follow its original route to Menethil Harbor instead of Stormwind Harbor - this restores the original design goal to separate between Kalimdor and Eastern Kingdom starting areas.
 * (_Optional_) Remove the Zeppelin added in 3.2 between Ogrimmar and Thunder Bluff - this restores the original design goal to separate between starting areas.
+* (_Optional_) Remove TBC npcs and gameobjects from the vanilla world until the player progresses to TBC
 * Restore original XP tables for levels 1-70
 * Restore achievement rewards removed in later WotLK patches (Glory of the Raider)
 * Change "badge-style" rewards (badges, emblems, etc.) to drop appropriate rewards for the correct original progression tier of the content when it was released, rather than catch-up badges for the latest tier
@@ -49,6 +50,11 @@ This module introduces the following changes. All changes can be made optional b
 * Restore Undercity to its pre-Wrathgate state (abomination guards, Varimathras, etc.)
 * Restore reputation requirements to items that originally required them, such as Argent Dawn enchants
 * (_Optional_) Add items that were only available to players through out-of-game means (TCG promotional items, real money purchases, etc) to appropriate places in game, such as Tabard of Flame being a rare drop from Ragnaros and Celestial Steed as a rare drop from Algalon the Observer.
+* AQ war effort, visual only. Quests involved will work, but the entire resource collection can't be completed.
+* AQ war, some of it has been restored
+* Scourge Invasion, available during the Naxx40 phase
+* Into the Breach, opening of the Dark Portal event
+
 
 # Profession Changes
 * (_Optional Files_) Restore the need to be near a Lexicon of Power to change Glyphs (Changed in patch 3.1)
@@ -73,7 +79,6 @@ This module introduces the following changes. All changes can be made optional b
 * Warlock - Require original mount questlines to receive class mounts
 * Paladin - Require original mount questlines to receive class mounts
 * Rogue (_Optional Files_) - Restore removed Poisons skill and Poison crafting
-* Rogue - Restore multiple ranks of stealth with increasing effectiveness
 * Mage - Restore removed Detect Magic flavor spell
 
 
