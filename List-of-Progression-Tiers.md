@@ -66,7 +66,7 @@ The Isle of Quel'danas will now unlock, allowing players to complete the questli
 
 ## Final boss: Kiljaeden
 
-# Tier 13 - Naxxramas WotLK, Eye of Eternity, Obsidian Sanctum (Level 80)
+# Tier 13 - Naxxramas WotLK, Eye of Eternity, Obsidian Sanctum
 Players will now be able to enter Northrend and level to 80.
 
 ## Final boss: Kelthuzad (Level 80 version)
