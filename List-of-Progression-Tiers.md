@@ -71,7 +71,7 @@ Players will now be able to enter Northrend and level to 80.
 
 ## Final boss: Kelthuzad (Level 80 version)
 
-# Tier 14 - Ulduar (Level 80) - patch 3.1
+# Tier 14 - Ulduar - patch 3.1
 Players will now be able to enter and complete Ulduar, with its associated quests.
 
 ## Final boss: Yogg Saron
@@ -81,12 +81,12 @@ This tier unlocks the Argent Tournament and its associated content.
 
 ## Final boss: Anub'arak
 
-# Tier 16 - Icecrown Citadel (Level 80) - patch 3.3
+# Tier 16 - Icecrown Citadel - patch 3.3
 Players will finally be able to enter ICC and challenge the Lich King.
 
 ## Final boss: The Lich King
 
-# Tier 17 - Ruby Sanctum (Level 80) - patch 3.3.5
+# Tier 17 - Ruby Sanctum - patch 3.3.5
 Players will be able to complete Ruby Sanctum, which is the only content unlocked in this tier. (It can be considered a "bonus tier" since the real story is completed after defeating the Lich King.)
 
 ## Final boss: Halion
