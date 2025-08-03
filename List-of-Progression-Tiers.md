@@ -46,22 +46,22 @@ Players will now be able to enter the Dark Portal and level up to 70. Attunement
 
 ## Final boss: Prince Malchezaar
 
-# Tier 9 - Serpentshrine Cavern, Tempest Keep (Level 70)
+# Tier 9 - Serpentshrine Cavern, Tempest Keep
 Players will now be able to complete the next set of attunements and enter the next set of TBC raids.
 
 ## Final boss: Kaelthas
 
-# Tier 10 - Hyjal Summit and Black Temple (Level 70)
+# Tier 10 - Hyjal Summit and Black Temple
 Players will now be able to complete the next set of attunements and enter the next set of TBC raids.
 
 ## Final boss: Illidan
 
-# Tier 11 - Zul'Aman (Level 70)
+# Tier 11 - Zul'Aman
 Next players will head to the Ghostlands to complete Zul'Aman.
 
 ## Final boss: Zul'jin
 
-# Tier 12 - Sunwell Plateau (Level 70)
+# Tier 12 - Sunwell Plateau
 The Isle of Quel'danas will now unlock, allowing players to complete the questlines there and enter Sunwell Plateau.
 
 ## Final boss: Kiljaeden
