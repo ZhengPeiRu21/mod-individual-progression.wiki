@@ -14,7 +14,7 @@ This is an AzerothCore module. It is installed through the same method as other 
 
 The SQL files can be run one of two ways:
 
-     a. If using the AzerothCore auto-db updater: Copy all files into AzerothCore/data/custom/db_world
+     a. If using the AzerothCore auto-db updater: Copy all files into AzerothCore/data/sql/custom/db_world
 
      b. Manually installed through your SQL interface of choice (SQL CLI, HeidiSQL, etc.)
 
