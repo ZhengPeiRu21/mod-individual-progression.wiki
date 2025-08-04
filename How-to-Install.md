@@ -16,9 +16,9 @@ The SQL files can be run one of three ways:
 
      a. If using the AzerothCore auto-db updater: Copy all files into AzerothCore/data/sql/custom/db_world
 
-     b. Manually installed through your SQL interface of choice (SQL CLI, HeidiSQL, etc.)
+     b. also with the auto-db updater, you could add:  $/modules/mod-individual-progression/sql/world/base  to acore_world/updates_include
 
-     c. add:  $/modules/mod-individual-progression/sql/world/base  to acore_world/updates_include
+     c. Manually installed through your SQL interface of choice (SQL CLI, HeidiSQL, etc.)
 
 6. Copy mod-individual-progression/conf/individualProgression.conf.dist to the config/modules directory relative to your AzerothCore binary. If the modules folder does not exist, please create it.
 7. Make a copy of the individualProgression.conf.dist file that you just copied, and name it individualProgression.conf. You should have both the .conf and the .conf.dist files in the config/modules/ directory, just as with the worldserver.conf files for base AzerothCore.
