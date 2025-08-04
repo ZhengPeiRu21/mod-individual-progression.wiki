@@ -16,7 +16,7 @@ The SQL files can be run one of three ways:
 
      a. If using the AzerothCore auto-db updater: Copy all files into AzerothCore/data/sql/custom/db_world
 
-     b. also with the auto-db updater, you could add:  $/modules/mod-individual-progression/sql/world/base  to acore_world/updates_include
+     b. also with the auto-db updater, add:  $/modules/mod-individual-progression/sql/world/base  to acore_world/updates_include
 
      c. Manually installed through your SQL interface of choice (SQL CLI, HeidiSQL, etc.)
 
