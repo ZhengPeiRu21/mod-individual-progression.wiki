@@ -14,7 +14,7 @@ This is an AzerothCore module. It is installed through the same method as other 
 
 The SQL files can be run one of three ways:
 
-     a. If using the AzerothCore auto-db updater: Copy all files into AzerothCore/data/sql/custom/db_world
+     a. If using the AzerothCore auto-db updater: Copy all sql files into AzerothCore/data/sql/custom/db_world
 
      b. also auto-db updater, add: $/modules/mod-individual-progression/sql/world/base to acore_world/updates_include
 
