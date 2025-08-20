@@ -1,6 +1,8 @@
 **Update 2025-08-20**
 The preview build no longer uses NPCbots, instead it now includes playerbots.
+
 MySQL has been updated to v8.2
+
 The list of updates is very long since 2024-05-30. Too long to mention here.
 You could go over the closed pull requests to get an idea of what's been added and fixed.
 
