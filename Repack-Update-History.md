@@ -8,6 +8,7 @@ You could go over the closed pull requests to get an idea of what's been added a
 
 Any update instructions below can be disregarded, they are no longer relevant.
 
+----
 
 **Update 2024-05-30**
 AzerothCore and all modules have been updated to their latest versions. Thanks again to all contributors helping to improve the module!
