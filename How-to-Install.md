@@ -12,7 +12,7 @@ This is an AzerothCore module. It is installed through the same method as other 
 5. While waiting for the building, check out the Individual Progression SQL files. Please pay special attention to the following:
 > All files that begin with "zz_optional" have some changes that some players may not want to run (for example, removing quest region markers on the map like pre-3.2 WoW, or using correct Vanilla item stack sizes, which tend to be smaller than WotLK,) They are configured to the most commonly desired defaults, but please examine these files to decide if you would like to not use any of them. Simply delete the SQL files you do not want to use.
 
-The SQL files are applied automatically when the worldserver gets updated. 
+The SQL files are applied automatically when the worldserver gets updated. Please check and make sure that Updates.EnableDatabases is set to 4 or 7.
 
 6. Copy mod-individual-progression/conf/individualProgression.conf.dist to the config/modules directory relative to your AzerothCore binary. If the modules folder does not exist, please create it.
 7. Make a copy of the individualProgression.conf.dist file that you just copied, and name it individualProgression.conf. You should have both the .conf and the .conf.dist files in the config/modules/ directory, just as with the worldserver.conf files for base AzerothCore.
