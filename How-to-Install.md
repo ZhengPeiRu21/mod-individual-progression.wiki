@@ -9,16 +9,11 @@ This is an AzerothCore module. It is installed through the same method as other 
 
 3. Re-run Cmake to detect the newly installed module
 4. Start your AzerothCore build
-5. While waiting for the building, run the SQL files. Please pay special attention to the following:
-> All files that begin with "optional_" or "zz_optional" have some changes that some players may want to not run (for example, removing quest region markers on the map like pre-3.2 WoW, or using correct Vanilla item stack sizes, which tend to be smaller than WotLK,) They are configured to the most commonly desired defaults, but please examine these files to decide if you would like to not use any of them. If you would like to not use a change, simply delete or do not run that particular SQL file.
+5. While waiting for the building, check out the Individual Progression SQL files. Please pay special attention to the following:
+> All files that begin with "zz_optional" have some changes that some players may not want to run (for example, removing quest region markers on the map like pre-3.2 WoW, or using correct Vanilla item stack sizes, which tend to be smaller than WotLK,) They are configured to the most commonly desired defaults, but please examine these files to decide if you would like to not use any of them. Simply delete the SQL files you do not want to use.
 
-The SQL files can be run one of three ways:
-
-     a. If using the AzerothCore auto-db updater: Copy all sql files into AzerothCore/data/sql/custom/db_world
-
-     b. also auto-db updater, add: $/modules/mod-individual-progression/sql/world/base to acore_world/updates_include
-
-     c. Manually installed through your SQL interface of choice (SQL CLI, HeidiSQL, etc.)
+The SQL files are applied automatically when the worldserver gets updated. 
+So make sure to remove the optional SQL files you do not want to use.
 
 6. Copy mod-individual-progression/conf/individualProgression.conf.dist to the config/modules directory relative to your AzerothCore binary. If the modules folder does not exist, please create it.
 7. Make a copy of the individualProgression.conf.dist file that you just copied, and name it individualProgression.conf. You should have both the .conf and the .conf.dist files in the config/modules/ directory, just as with the worldserver.conf files for base AzerothCore.
