@@ -9,8 +9,10 @@ This is an AzerothCore module. It is installed through the same method as other 
 
 3. Re-run Cmake to detect the newly installed module
 4. Start your AzerothCore build
-5. While waiting for the building, check out the Individual Progression SQL files. Please pay special attention to the following:
-> All files that begin with "zz_optional" have some changes that some players may not want to run (for example, removing quest region markers on the map like pre-3.2 WoW, or using correct Vanilla item stack sizes, which tend to be smaller than WotLK,) They are configured to the most commonly desired defaults, but please examine these files to decide if you would like to not use any of them. Simply delete the SQL files you do not want to use.
+5. While waiting for the building, check out the Individual Progression SQL files. You can find them in `optional/sql/world`
+
+Please pay special attention to the following:
+> All files that begin with "zz_optional" have some changes that some players may not want to run (for example, removing quest region markers on the map like pre-3.2 WoW, or using correct Vanilla item stack sizes, which tend to be smaller than WotLK,) They are configured to the most commonly desired defaults, but please examine these files to decide if you would like to not use them or not. Simply delete the SQL files you do not want to use.
 
 The SQL files are applied automatically when the worldserver gets updated. Please check and make sure that Updates.EnableDatabases is set to 4 or 7 in the worldserver.conf file.
 
