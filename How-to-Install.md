@@ -12,7 +12,7 @@ This is an AzerothCore module. It is installed through the same method as other 
 5. Check out the optional Individual Progression SQL files. You can find them in `optional/sql/world`
 
 Please pay special attention to the following:
-> All files that begin with "zz_optional" have some changes that some players may not want to run (for example, using correct Vanilla item stack sizes, which tend to be smaller than WotLK,) They are configured to the most commonly desired defaults, but please examine these files to decide if you would like to use them or not. Simply delete the SQL files you do not want to use.
+> All files that begin with "zz_optional" have some changes that some players may not want to run (for example, using correct Vanilla item stack sizes, which tend to be smaller than WotLK,) They are configured to the most commonly desired defaults, but please examine these files to decide if you would like to use them or not.
 
 The SQL files are applied automatically when the worldserver gets updated. Please check and make sure that Updates.EnableDatabases is set to 4 or 7 in the worldserver.conf file.
 
