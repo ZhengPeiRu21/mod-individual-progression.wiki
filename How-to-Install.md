@@ -24,7 +24,7 @@ The SQL files are applied automatically when the worldserver gets updated. Pleas
 ***
 
 10. The Optional files provide several adjustments that require a custom client patch due to data that cannot be changed only on the server. Most notably, these include original Vanilla profession recipes and spell reagents, and restoring the Rogue poison skill. If you decide to use the optional patches, it is recommended that you ensure every player connecting has the custom patch, or they will run into issues such as the crafting recipe UI showing the WotLK version of a recipe, but the server requiring the Vanilla ingredients. If you would like to use the optional patches:
-> a. Extract dbc.zip in the mod-individual-progression/optional directory
+> a. Extract dbc.7z in the mod-individual-progression/optional directory
 
 > b. Move all of the .dbc files into the dbc directory of your server, overwriting the existing files. (Please back up the existing files first if you would like to uninstall the module later.) There should be a total of 4 dbc files overwritten.
 
