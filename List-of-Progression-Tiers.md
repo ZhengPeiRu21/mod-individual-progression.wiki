@@ -16,7 +16,7 @@ If desired, this phase can be skipped by completing the alternative Bang a Gong!
 
 The AQ war effort is active during this tier. It can't be completed, but all the turn-in quests are available. 
 
-## Final quest: Might of Kalimdor or Bang a Gong!
+## Final quest: Might of Kalimdor or Simply Bang a Gong!
 
 # Tier 4 - AQ-War (Level 60)
 During this phase the AQ war is active. This phase ends after completing the new Chaos and Destruction quest.
