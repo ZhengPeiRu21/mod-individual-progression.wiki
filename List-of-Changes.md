@@ -7,8 +7,6 @@ This module introduces the following changes. All changes can be made optional b
 * (_Configurable_) Reduce player health from levels 1-60 and 61-70 to better approximate designed mob difficulty for these levels
 * (_Configurable_) Reduce player damage and healing from levels 1-60 and 61-70 to better approximate designed mob difficulty for these levels
 * Cap players to correct level caps for each player's progression (60 until completing Naxxramas, 70 until completing Sunwell)
-* (_Configurable_) After completing Vanilla content, apply a penalty to Vanilla end-game gear so that it is better to be replaced with TBC leveling gear (otherwise no players would replace their Naxx gear until TBC endgame, and TBC leveling would be trivially easy)
-* (_Configurable_) After completing TBC content, apply a penalty to TBC end-game gear so that it is better to be replaced with WotLK Leveling gear
 * (_Configurable_) Prevent players from trading or grouping with those in lower progression tiers to prevent sequence breaking
 * (_Configurable_) Prevent players from creating Death Knights until reaching WotLK content
   * Death Knights by default start at WotLK progression, so they do not need to repeat the progression required to unlock them
