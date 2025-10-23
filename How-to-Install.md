@@ -29,7 +29,7 @@ The SQL files are applied automatically when the worldserver gets updated. Pleas
 > b. Move all of the .dbc files into the dbc directory of your server, overwriting the existing files. (Please back up the existing files first if you would like to uninstall the module later.) There should be a 3 dbc files overwritten.
 
 > c. Extract either patch-V.7z or patch-S.7z. patch-V has modified mana costs for Vanilla and TBC spells. patch-S keeps the WotLK mana costs.
-Place patch-V.mpq (or patch-S.mpq) into the Data directory of the client. Do NOT use both!
+Place patch-V.mpq (or patch-S.mpq) into the Data directory of the client. Do NOT use both!<br>
 Place Spell.dbc into the dbc directory of your server, overwriting the existing file.
 
 ***
