@@ -11,11 +11,12 @@ Blackwing Lair is now available. Players are able to enter without having defeat
 ## Final boss: Nefarian
 
 # Tier 3 - Pre-AQ (Level 60)
-This tier is for the AQ war effort and the quest chain to open the gates. The quest chain becomes available after the war effort has been completed and ends with the players ringing the Scarab Gong and opening the gates of AQ. Zul'gurub becomes available in this phase as well.
-If desired, the Scarab Lord quest chain can be skipped by completing the alternative Simply Bang a Gong! quest available at the Scarab Gong.
+This tier is for the AQ war effort and the Scarab Lord quest chain to open the gates. The quest chain becomes available after the war effort has been completed and ends with the players ringing the Scarab Gong and opening the gates of AQ. If desired, the Scarab Lord quest chain can be skipped by completing the alternative Simply Bang a Gong! quest available at the Scarab Gong.
 
 The AQ war effort is now required. To complete the war effort every player needs to complete each resource turn in quest at least once.
 After that the quest to complete the war effort becomes available. 1000 Commendation Signets are required to complete the war effort.
+
+Zul'gurub becomes available in this phase as well.
 
 ## Final quest: (Simply) Bang a Gong!
 
