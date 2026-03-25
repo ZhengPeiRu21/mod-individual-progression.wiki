@@ -114,3 +114,4 @@ This module introduces the following changes. All changes can be made optional b
 * Professions added in later expansions
   * I feel it is a better progression flow to allow leveling these professions during the regular progression path, rather than unlocking it later and requiring players to return to low-level content at a high level to progress them.
   * The default stat adjustments were designed with the bonuses from these professions in mind, so they do not disrupt game balance
+  * (_Optional Files_) phase the Jewelcrafting and Inscription trainers and vendors until they were originally introduced.
