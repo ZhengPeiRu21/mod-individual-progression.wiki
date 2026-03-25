@@ -4,7 +4,6 @@ This module introduces the following changes. All changes can be made optional b
 * Adds progression aware phasing to all content so it only appears for players who have reached the appropriate level of progression
 * Adds progression based limitations to prevent players from entering higher tiered progression content before completing appropriate content
   * For example, restores the door blocking entrance to Caverns of Time until TBC content is reached
-* (_Configurable_) Reduce player health from levels 1-60 and 61-70 to better approximate designed mob difficulty for these levels
 * (_Configurable_) Reduce player damage and healing from levels 1-60 and 61-70 to better approximate designed mob difficulty for these levels
 * Cap players to correct level caps for each player's progression (60 until completing Naxxramas, 70 until completing Sunwell)
 * (_Configurable_) Prevent players from trading or grouping with those in lower progression tiers to prevent sequence breaking
@@ -48,10 +47,18 @@ This module introduces the following changes. All changes can be made optional b
 * Restore Undercity to its pre-Wrathgate state (abomination guards, Varimathras, etc.)
 * Restore reputation requirements to items that originally required them, such as Argent Dawn enchants
 * (_Optional_) Add items that were only available to players through out-of-game means (TCG promotional items, real money purchases, etc) to appropriate places in game, such as Tabard of Flame being a rare drop from Ragnaros and Celestial Steed as a rare drop from Algalon the Observer.
-* AQ war effort, visual only. Quests involved will work, but the entire resource collection can't be completed.
+* AQ war effort, every player needs to complete a certain amount of resource turn in to progress.
 * AQ war, some of it has been restored
 * Scourge Invasion, available during the Naxx40 phase
 * Into the Breach, opening of the Dark Portal event
+* Restore Purgation Isle in Hillsbrad Foothills
+* complete overhaul of TBC Skettis area
+* 300+ patrols restored in dungeons and the open world
+* (_Optional Files_) restore "Increased healing done and damage done for all magical spells and effects." for vanilla and TBC items
+* Shattrath phasing and restoration of the recruitment event on Aldor Rise
+* Phased TBC/WotLK vendor items in vanilla zones
+* WotLK emblems drop based on your progression level
+* Complete overhaul of smartAI for vanilla creatures. All zones, all dungeons.
 
 
 # Profession Changes
@@ -59,6 +66,8 @@ This module introduces the following changes. All changes can be made optional b
 * (_Optional Files_) Restore original Vanilla and TBC crafting recipes, including pre-nerf versions for recipes nerfed in later patches of the same expansion
 * (_Optional Files_) Restore original progression levels (when recipes turn orange, yellow, green and grey) for all profession recipes
 * (_Optional Files_) Restore special crafting requirements, such as needing to be at an Alchemy Lab for high level Alchemy recipes
+* (_Optional Files_) Restore crafting specializations
+* (_Optional Files_) Restore crafting cool down timers
 * Limit all crafting recipes to only be available when players reach the appropriate progression tiers
 * (_Configurable_) Restore Fishing leveling to its pre-3.1 behavior (requires fishing to be leveling in level-appropriate zones)
 * Restore all recipes to their original locations - world drops, boss and raid drops, unique vendor purchases, etc.
@@ -78,6 +87,16 @@ This module introduces the following changes. All changes can be made optional b
 * Paladin - Require original mount questlines to receive class mounts
 * Rogue (_Optional Files_) - Restore removed Poisons skill and Poison crafting
 * Mage - Restore removed Detect Magic flavor spell
+
+
+# PvP Changes
+* (_Optional Files_) Simple vanilla pvp system.
+* (_Configurable_) Ranks earned based on number of kills.
+* (_Configurable_) set TBC and WotLK arena seasons
+* Officer rooms in Stormwind and Orgrimmar locked until pvp rank 6 (during vanilla)
+* All rewards restored for arena seasons.
+* TBC prices restored for pvp items
+* Vanilla version of Alterac Valley, mostly restored
 
 
 ***
