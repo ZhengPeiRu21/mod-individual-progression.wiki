@@ -29,7 +29,6 @@ This module introduces the following changes. All changes can be made optional b
 * Restored original Vanilla and TBC vendors, with correct inventories and prices
 * Restore 1.12 Riding requirements and costs
 * Restore original TBC requirements and costs for flying mounts, removed flying mount vendors added to level 60 areas
-* (_Optional_) Require Zul'gurub attunement quest-line (originally not required as it was intended as a quick catch-up raid)
 * Restore all original TBC Attunements
 * (_Optional_, _Configurable_) Remove quest hints added in 2.4 and 3.2 (sparkly objects, exclamation marks over world objects with hidden quests, map markers, etc.)
 * Restore original race and class stats for levels 1-70 (normalized in patch 3.0)
