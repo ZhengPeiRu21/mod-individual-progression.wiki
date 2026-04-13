@@ -58,6 +58,7 @@ This module introduces the following changes. All changes can be made optional b
 * Phased TBC/WotLK vendor items in vanilla zones
 * WotLK emblems drop based on your progression level
 * Complete overhaul of smartAI for vanilla creatures. All zones, all dungeons.
+* personal Isle of Quel'Danas Progression based on your Shattered Sun reputation
 
 
 # Profession Changes
