@@ -90,12 +90,12 @@ This module introduces the following changes. All changes can be made optional b
 
 
 # PvP Changes
-* (_Optional Files_) Simple vanilla pvp system.
+* Simple vanilla pvp system.
 * (_Configurable_) Ranks earned based on number of kills.
 * (_Configurable_) set TBC and WotLK arena seasons
 * Officer rooms in Stormwind and Orgrimmar locked until pvp rank 6 (during vanilla)
 * All rewards restored for arena seasons.
-* TBC prices restored for pvp items
+* (_Optional Files_) TBC prices restored for pvp items
 * Vanilla version of Alterac Valley, mostly restored
 
 
