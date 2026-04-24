@@ -87,7 +87,7 @@ This module introduces the following changes. All changes can be made optional b
 * Paladin - Require original mount questlines to receive class mounts
 * (_Optional Files_) Rogue - Restore removed Poisons skill and Poison crafting
 * Mage - Restore removed Detect Magic flavor spell
-* (_Optional Files_) Using patch-V will restore vanilla static mana costs, with the exception of spells that are still used during WotLK.
+* (_Optional Files_) Using patch-V will restore vanilla static mana costs, with the exception of spells that are still used in WotLK.
 
 
 # PvP Changes
