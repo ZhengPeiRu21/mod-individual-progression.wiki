@@ -85,8 +85,9 @@ This module introduces the following changes. All changes can be made optional b
 * Warlock - Restored removed Imp questlines
 * Warlock - Require original mount questlines to receive class mounts
 * Paladin - Require original mount questlines to receive class mounts
-* Rogue (_Optional Files_) - Restore removed Poisons skill and Poison crafting
+* (_Optional Files_) Rogue - Restore removed Poisons skill and Poison crafting
 * Mage - Restore removed Detect Magic flavor spell
+* (_Optional Files_) Using patch-V will restore vanilla static mana costs, with the exception of spells that are still used during WotLK.
 
 
 # PvP Changes
@@ -102,7 +103,7 @@ This module introduces the following changes. All changes can be made optional b
 ***
 
 # Not Changed
-* WotLK Spells, Talents, and Class Designs
+* WotLK Talents and Class Designs
   * Firstly, WotLK class design is praised for being fun to play and resolving the issue of certain classes and builds being "non-viable".
   * Secondly, client limitations prevent changing spell behavior and available talents based on level range, so it would require extensive client modification to restore original talents for each progression tier
   * Due to the added stat adjustments at appropriate level tiers, content should be at appropriate original level of difficulty despite increased power of WotLK talents
