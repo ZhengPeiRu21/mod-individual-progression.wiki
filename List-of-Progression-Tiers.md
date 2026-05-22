@@ -54,7 +54,7 @@ Players will now be able to complete the next set of attunements and enter the n
 ## Final boss: Kaelthas
 
 # Tier 10 - Hyjal Summit and Black Temple
-Players will now be able to complete the next set of attunements and enter the next set of TBC raids.
+Players will now be able to complete the next set of attunements and enter the next set of TBC raids.&nbsp
 Completing this tier will unlock Sunwell Plateau.
 
 ## Final boss: Illidan
