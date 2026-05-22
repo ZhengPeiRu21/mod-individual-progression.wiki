@@ -55,11 +55,14 @@ Players will now be able to complete the next set of attunements and enter the n
 
 # Tier 10 - Hyjal Summit and Black Temple
 Players will now be able to complete the next set of attunements and enter the next set of TBC raids.
+Completing this tier will unlock Sunwell Plateau.
 
 ## Final boss: Illidan
 
-# Tier 11 - Zul'Aman
-Next players will head to the Ghostlands to complete Zul'Aman.
+# Zul'Aman
+Zul'Aman is located in the Ghostlands and is an optional raid.
+This progression tier can be configured to be available sooner.
+By default it will unlock after Black Temple.
 
 ## Final boss: Zul'jin
 
