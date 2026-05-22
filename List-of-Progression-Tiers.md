@@ -55,6 +55,7 @@ Players will now be able to complete the next set of attunements and enter the n
 
 # Tier 10 - Hyjal Summit and Black Temple
 Players can enter Hyjal now. Currently you don't need to fully complete Hyjal to be able to enter Black Temple.
+
 Completing this tier will unlock Sunwell Plateau.
 
 ## Final boss: Illidan
