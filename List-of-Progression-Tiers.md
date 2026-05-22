@@ -44,7 +44,9 @@ This is a short phase. Enemies are coming out of the Dark Portal. Help the Argen
 ## Final quest: Into the Breach
 
 # Tier 8 - Karazhan, Gruul's Lair, Magtheridon's Lair (Level 70)
-Players will now be able to enter the Dark Portal and level up to 70. Attunements will be necessary to enter the TBC raids, which will require completing TBC heroics.
+Players will now be able to enter the Dark Portal and level up to 70. 
+
+Attunements will be necessary to enter the TBC raids, which will require completing TBC heroics.
 
 ## Final boss: Prince Malchezaar
 
