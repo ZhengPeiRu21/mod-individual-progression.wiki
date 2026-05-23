@@ -71,7 +71,9 @@ By default it will unlock after Black Temple.
 ## Final boss: Zul'jin
 
 # Tier 12 - Sunwell Plateau
-The Isle of Quel'danas will now unlock, allowing players to complete the questlines there and enter Sunwell Plateau.
+The Isle of Quel'danas is now unlocked, allowing players to complete the daily questss there and enter Sunwell Plateau.
+
+The isle has it's own individual progression. Players unlock more quests as their reputation with the Shattered Sun Offensive increases.
 
 ## Final boss: Kiljaeden
 
