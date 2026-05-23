@@ -62,9 +62,9 @@ Completing this tier will unlock Sunwell Plateau.
 
 ## Final boss: Illidan
 
-# Zul'Aman
+# Zul'Aman (previously tier 11)
 Zul'Aman is located in the Ghostlands and is an optional raid.
-This progression tier can be configured to be available sooner.
+This raid can be configured to be available sooner in the config file for this module.
 By default it will unlock after Black Temple.
 
 ## Final boss: Zul'jin
