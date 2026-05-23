@@ -16,7 +16,7 @@ This tier is for the AQ war effort and the Scarab Lord quest chain to open the g
 The AQ war effort is now required. To complete the war effort every player needs to complete each resource turn in quest at least once.
 After that the quest to complete the war effort becomes available. 1000 Commendation Signets are required to complete the war effort.
 
-Zul'gurub becomes available in this phase as well.
+Zul'Gurub becomes available in this phase as well. Although this raid can be configured to open earlier in the config file.
 
 ## Final quest: (Simply) Bang a Gong!
 
